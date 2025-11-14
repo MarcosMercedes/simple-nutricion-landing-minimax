@@ -1,0 +1,135 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "project": {
+    "name": "Simple Nutricion - Futuristic Neon Professional",
+    "version": "2.0",
+    "style": "Dark Futuristic Neon Professional",
+    "date": "2025-10-31"
+  },
+  "color": {
+    "background": {
+      "primary": { "$type": "color", "$value": "#0f0f0f", "$description": "Main page background - deepest dark" },
+      "secondary": { "$type": "color", "$value": "#1a1a1a", "$description": "Cards, elevated containers" },
+      "tertiary": { "$type": "color", "$value": "#2a2a2a", "$description": "Hover states, active elements" },
+      "modal": { "$type": "color", "$value": "#121212", "$description": "Modal overlays" }
+    },
+    "neon-green": {
+      "400": { "$type": "color", "$value": "#39ff14", "$description": "Bright neon - intense glow" },
+      "500": { "$type": "color", "$value": "#00ff88", "$description": "Primary corporate neon - CTAs, key accents" },
+      "600": { "$type": "color", "$value": "#00cc6e", "$description": "Hover states - darker neon" },
+      "900": { "$type": "color", "$value": "#00663b", "$description": "Backgrounds with neon tint" }
+    },
+    "neon-cyan": {
+      "400": { "$type": "color", "$value": "#00e4ff", "$description": "Bright cyan - tech accents" },
+      "500": { "$type": "color", "$value": "#00d4ff", "$description": "Primary cyan - links, tech icons" },
+      "600": { "$type": "color", "$value": "#00b3d9", "$description": "Hover cyan" }
+    },
+    "neon-purple": {
+      "500": { "$type": "color", "$value": "#8b5cf6", "$description": "Premium highlights, exclusive badges" },
+      "600": { "$type": "color", "$value": "#7c3aed", "$description": "Hover purple" }
+    },
+    "text": {
+      "primary": { "$type": "color", "$value": "#ffffff", "$description": "Main headings, CTAs - 100% white" },
+      "secondary": { "$type": "color", "$value": "rgba(255,255,255,0.75)", "$description": "Body text - 75% white" },
+      "tertiary": { "$type": "color", "$value": "rgba(255,255,255,0.50)", "$description": "Captions, metadata - 50% white" },
+      "disabled": { "$type": "color", "$value": "rgba(255,255,255,0.30)", "$description": "Disabled states - 30% white" }
+    },
+    "semantic": {
+      "error": { "$type": "color", "$value": "#ff4444", "$description": "Errors, pyramid schemes" },
+      "warning": { "$type": "color", "$value": "#ffaa00", "$description": "Warnings" },
+      "success": { "$type": "color", "$value": "#00ff88", "$description": "Success - same as neon-green-500" }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "display": { "$type": "fontFamily", "$value": "'Orbitron', sans-serif", "$description": "Futuristic headings" },
+      "body": { "$type": "fontFamily", "$value": "'Exo 2', sans-serif", "$description": "Body text, navigation" },
+      "mono": { "$type": "fontFamily", "$value": "'JetBrains Mono', monospace", "$description": "Technical data (optional)" }
+    },
+    "fontSize": {
+      "hero": { "$type": "dimension", "$value": "72px", "$description": "Hero titles (40px mobile)" },
+      "title": { "$type": "dimension", "$value": "56px", "$description": "Section titles (32px mobile)" },
+      "subtitle": { "$type": "dimension", "$value": "36px", "$description": "Subtitles (24px mobile)" },
+      "large": { "$type": "dimension", "$value": "24px", "$description": "Large text (18px mobile)" },
+      "body": { "$type": "dimension", "$value": "18px", "$description": "Body text (16px mobile)" },
+      "small": { "$type": "dimension", "$value": "14px", "$description": "Captions (12px mobile)" }
+    },
+    "fontWeight": {
+      "light": { "$type": "number", "$value": 300 },
+      "regular": { "$type": "number", "$value": 400 },
+      "medium": { "$type": "number", "$value": 500 },
+      "semibold": { "$type": "number", "$value": 600 },
+      "bold": { "$type": "number", "$value": 700 },
+      "black": { "$type": "number", "$value": 900 }
+    },
+    "lineHeight": {
+      "tight": { "$type": "number", "$value": 1.1, "$description": "Hero titles" },
+      "heading": { "$type": "number", "$value": 1.2, "$description": "Section headings" },
+      "relaxed": { "$type": "number", "$value": 1.6, "$description": "Body text" },
+      "loose": { "$type": "number", "$value": 1.7, "$description": "Long-form content" }
+    },
+    "letterSpacing": {
+      "tighter": { "$type": "dimension", "$value": "-0.02em", "$description": "Large headings" },
+      "tight": { "$type": "dimension", "$value": "-0.01em", "$description": "Titles" },
+      "normal": { "$type": "dimension", "$value": "0em" },
+      "wide": { "$type": "dimension", "$value": "0.02em", "$description": "Small text" }
+    }
+  },
+  "spacing": {
+    "xs": { "$type": "dimension", "$value": "8px", "$description": "Tiny gaps, icon padding" },
+    "sm": { "$type": "dimension", "$value": "16px", "$description": "Related elements" },
+    "md": { "$type": "dimension", "$value": "24px", "$description": "Card gaps" },
+    "lg": { "$type": "dimension", "$value": "32px", "$description": "Card padding" },
+    "xl": { "$type": "dimension", "$value": "48px", "$description": "Section padding" },
+    "2xl": { "$type": "dimension", "$value": "64px", "$description": "Section gaps (minor)" },
+    "3xl": { "$type": "dimension", "$value": "96px", "$description": "Main section separation" },
+    "4xl": { "$type": "dimension", "$value": "128px", "$description": "Hero/CTA vertical padding" }
+  },
+  "borderRadius": {
+    "sm": { "$type": "dimension", "$value": "8px", "$description": "Badges, pills" },
+    "md": { "$type": "dimension", "$value": "12px", "$description": "Buttons" },
+    "lg": { "$type": "dimension", "$value": "16px", "$description": "Cards" },
+    "xl": { "$type": "dimension", "$value": "24px", "$description": "Modals, hero containers" },
+    "full": { "$type": "dimension", "$value": "9999px", "$description": "Circular elements" }
+  },
+  "boxShadow": {
+    "neon-sm": { "$type": "shadow", "$value": "0 2px 8px rgba(0,255,136,0.15), 0 0 16px rgba(0,255,136,0.1)", "$description": "Subtle neon glow" },
+    "neon-md": { "$type": "shadow", "$value": "0 4px 16px rgba(0,255,136,0.2), 0 0 24px rgba(0,255,136,0.15)", "$description": "Medium neon glow" },
+    "neon-lg": { "$type": "shadow", "$value": "0 8px 32px rgba(0,255,136,0.25), 0 0 40px rgba(0,255,136,0.2)", "$description": "Large neon glow - modals, CTAs" },
+    "cyan": { "$type": "shadow", "$value": "0 4px 20px rgba(0,212,255,0.3), 0 0 30px rgba(0,212,255,0.2)", "$description": "Cyan tech glow" },
+    "purple": { "$type": "shadow", "$value": "0 4px 16px rgba(139,92,246,0.25), 0 0 24px rgba(139,92,246,0.15)", "$description": "Purple premium glow" }
+  },
+  "animation": {
+    "duration": {
+      "instant": { "$type": "duration", "$value": "150ms", "$description": "Micro-interactions" },
+      "fast": { "$type": "duration", "$value": "250ms", "$description": "Hover states" },
+      "normal": { "$type": "duration", "$value": "350ms", "$description": "Modals, dropdowns" },
+      "slow": { "$type": "duration", "$value": "500ms", "$description": "Scroll reveals" },
+      "pulse": { "$type": "duration", "$value": "2000ms", "$description": "Glow pulse animations" }
+    },
+    "easing": {
+      "out": { "$type": "cubicBezier", "$value": [0.0, 0.0, 0.2, 1.0], "$description": "Ease-out - most interactions" },
+      "inOut": { "$type": "cubicBezier", "$value": [0.42, 0.0, 0.58, 1.0], "$description": "Ease-in-out - smooth loops" }
+    }
+  },
+  "effects": {
+    "textGlow": {
+      "hero": { "$type": "shadow", "$value": "0 0 24px rgba(0,255,136,0.3), 0 0 48px rgba(0,255,136,0.15)", "$description": "Hero title glow" },
+      "title": { "$type": "shadow", "$value": "0 0 16px rgba(0,255,136,0.2)", "$description": "Section title glow" },
+      "subtle": { "$type": "shadow", "$value": "0 0 12px rgba(0,255,136,0.15)", "$description": "Subtle text glow" }
+    },
+    "logoGlow": { "$type": "shadow", "$value": "0 0 12px rgba(0,255,136,0.4)", "$description": "Logo neon effect" }
+  },
+  "layout": {
+    "container": {
+      "maxWidth": { "$type": "dimension", "$value": "1400px", "$description": "Max content width" },
+      "padding": { "$type": "dimension", "$value": "32px", "$description": "Horizontal padding (16px mobile)" }
+    },
+    "navigation": {
+      "height": { "$type": "dimension", "$value": "72px", "$description": "Nav height desktop (64px mobile)" }
+    },
+    "hero": {
+      "height": { "$type": "dimension", "$value": "600px", "$description": "Hero section height (500px mobile)" }
+    }
+  }
+}

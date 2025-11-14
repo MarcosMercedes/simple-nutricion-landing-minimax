@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Nutricion - Una Oportunidad Real de Negocio</title>
+    <meta name="description" content="Descubre la diferencia entre un negocio multinivel legítimo y un esquema piramidal. Conoce cómo Simple Nutricion puede transformar tu vida.">
+    
+    <!-- Google Fonts - Futuristic Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ===== CSS CUSTOM PROPERTIES - DESIGN TOKENS ===== */
+        :root {
+            /* Colors - Background (85% of design) */
+            --bg-primary: #0f0f0f;
+            --bg-secondary: #1a1a1a;
+            --bg-tertiary: #2a2a2a;
+            --bg-modal: #121212;
+            
+            /* Colors - Neon Green Corporate (8%) */
+            --neon-green-400: #39ff14;
+            --neon-green-500: #00ff88;
+            --neon-green-600: #00cc6e;
+            --neon-green-900: #00663b;
+            
+            /* Colors - Neon Cyan Tech (5%) */
+            --neon-cyan-400: #00e4ff;
+            --neon-cyan-500: #00d4ff;
+            --neon-cyan-600: #00b3d9;
+            
+            /* Colors - Neon Purple Premium (2%) */
+            --neon-purple-500: #8b5cf6;
+            --neon-purple-600: #7c3aed;
+            
+            /* Colors - Text (White variations) */
+            --text-primary: #ffffff;
+            --text-secondary: rgba(255,255,255,0.75);
+            --text-tertiary: rgba(255,255,255,0.50);
+            --text-disabled: rgba(255,255,255,0.30);
+            
+            /* Colors - Semantic */
+            --semantic-error: #ff4444;
+            --semantic-warning: #ffaa00;
+            --semantic-success: #00ff88;
+            
+            /* Typography */
+            --font-display: 'Orbitron', sans-serif;
+            --font-body: 'Exo 2', sans-serif;
+            
+            /* Font Sizes */
+            --fs-hero: 72px;
+            --fs-title: 56px;
+            --fs-subtitle: 36px;
+            --fs-large: 24px;
+            --fs-body: 18px;
+            --fs-small: 14px;
+            
+            /* Font Sizes Mobile */
+            --fs-hero-mobile: 40px;
+            --fs-title-mobile: 32px;
+            --fs-subtitle-mobile: 24px;
+            --fs-large-mobile: 18px;
+            --fs-body-mobile: 16px;
+            --fs-small-mobile: 12px;
+            
+            /* Spacing - 4pt System */
+            --space-xs: 8px;
+            --space-sm: 16px;
+            --space-md: 24px;
+            --space-lg: 32px;
+            --space-xl: 48px;
+            --space-2xl: 64px;
+            --space-3xl: 96px;
+            --space-4xl: 128px;
+            
+            /* Border Radius */
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-xl: 24px;
+            
+            /* Box Shadows - Neon Effects */
+            --shadow-neon-sm: 0 2px 8px rgba(0,255,136,0.15), 0 0 16px rgba(0,255,136,0.1);
+            --shadow-neon-md: 0 4px 16px rgba(0,255,136,0.2), 0 0 24px rgba(0,255,136,0.15);
+            --shadow-neon-lg: 0 8px 32px rgba(0,255,136,0.25), 0 0 40px rgba(0,255,136,0.2);
+            --shadow-cyan: 0 4px 20px rgba(0,212,255,0.3), 0 0 30px rgba(0,212,255,0.2);
+            --shadow-purple: 0 4px 16px rgba(139,92,246,0.25), 0 0 24px rgba(139,92,246,0.15);
+            
+            /* Text Glow Effects */
+            --glow-hero: 0 0 24px rgba(0,255,136,0.3), 0 0 48px rgba(0,255,136,0.15);
+            --glow-title: 0 0 16px rgba(0,255,136,0.2);
+            --glow-subtle: 0 0 12px rgba(0,255,136,0.15);
+            --glow-logo: 0 0 12px rgba(0,255,136,0.4);
+            
+            /* Animation Durations */
+            --duration-instant: 150ms;
+            --duration-fast: 250ms;
+            --duration-normal: 350ms;
+            --duration-slow: 500ms;
+            --duration-pulse: 2000ms;
+            
+            /* Layout */
+            --container-max: 1400px;
+            --nav-height: 72px;
+            --nav-height-mobile: 64px;
+        }
+        
+        /* ===== RESET & BASE STYLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        /* ===== NEON ANIMATIONS ===== */
+        @keyframes neon-pulse {
+            0%, 100% {
+                filter: drop-shadow(var(--glow-logo));
+                opacity: 1;
+            }
+            50% {
+                filter: drop-shadow(0 0 20px rgba(0,255,136,0.6));
+                opacity: 0.9;
+            }
+        }
+        
+        @keyframes gradient-shift {
+            0%, 100% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+        }
+        
+        @keyframes border-glow {
+            0%, 100% {
+                box-shadow: var(--shadow-neon-md);
+            }
+            50% {
+                box-shadow: var(--shadow-neon-lg);
+            }
+        }
+        
+        @keyframes fade-in-up {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* ===== COMPONENT: NAVIGATION ===== */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 50;
+            backdrop-filter: blur(12px);
+            background: rgba(15, 15, 15, 0.85);
+            border-bottom: 1px solid rgba(0, 255, 136, 0.1);
+            transition: all var(--duration-normal) ease-out;
+        }
+        
+        .nav.scrolled {
+            background: rgba(15, 15, 15, 0.95);
+            border-bottom-color: rgba(0, 255, 136, 0.2);
+        }
+        
+        .nav-container {
+            max-width: var(--container-max);
+            margin: 0 auto;
+            padding: 0 var(--space-lg);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: var(--nav-height);
+        }
+        
+        .nav-brand {
+            display: flex;
+            align-items: center;
+        }
+        
+        .nav-logo {
+            height: 48px;
+            width: auto;
+            filter: drop-shadow(var(--glow-logo));
+            animation: neon-pulse var(--duration-pulse) ease-in-out infinite;
+            transition: filter var(--duration-fast) ease-out;
+        }
+        
+        .nav-logo:hover {
+            filter: drop-shadow(0 0 20px rgba(0,255,136,0.6));
+        }
+        
+        .nav-title {
+            margin-left: var(--space-sm);
+            font-family: var(--font-display);
+            font-size: var(--fs-large);
+            font-weight: 700;
+            color: var(--text-primary);
+            text-shadow: var(--glow-subtle);
+        }
+        
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: var(--space-xl);
+        }
+        
+        .nav-link {
+            font-size: var(--fs-body);
+            font-weight: 500;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: all var(--duration-fast) ease-out;
+            position: relative;
+        }
+        
+        .nav-link:hover {
+            color: var(--neon-cyan-500);
+            text-shadow: var(--glow-subtle);
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--neon-cyan-500);
+            transition: width var(--duration-fast) ease-out;
+            box-shadow: 0 0 8px rgba(0, 212, 255, 0.5);
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        /* ===== COMPONENT: BUTTONS ===== */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-body);
+            font-weight: 600;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: all var(--duration-fast) ease-out;
+            border-radius: var(--radius-md);
+            will-change: transform;
+        }
+        
+        .btn-primary-neon {
+            background: var(--neon-green-500);
+            color: var(--bg-primary);
+            padding: var(--space-sm) var(--space-lg);
+            font-size: var(--fs-body);
+            box-shadow: var(--shadow-neon-md);
+        }
+        
+        .btn-primary-neon:hover {
+            background: var(--neon-green-600);
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: var(--shadow-neon-lg);
+        }
+        
+        .btn-primary-neon:active {
+            transform: translateY(0) scale(1);
+        }
+        
+        .btn-ghost-neon {
+            background: transparent;
+            color: var(--text-primary);
+            padding: var(--space-sm) var(--space-lg);
+            font-size: var(--fs-body);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(8px);
+        }
+        
+        .btn-ghost-neon:hover {
+            border-color: var(--neon-cyan-500);
+            background: rgba(0, 212, 255, 0.1);
+            color: var(--neon-cyan-500);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-cyan);
+        }
+        
+        .btn-cta {
+            background: linear-gradient(135deg, var(--neon-green-500) 0%, var(--neon-cyan-500) 100%);
+            color: var(--bg-primary);
+            padding: var(--space-md) var(--space-xl);
+            font-size: var(--fs-large);
+            font-weight: 700;
+            box-shadow: var(--shadow-neon-lg);
+        }
+        
+        .btn-cta:hover {
+            transform: translateY(-3px) scale(1.03);
+            box-shadow: 0 12px 40px rgba(0,255,136,0.3), 0 0 60px rgba(0,255,136,0.25);
+        }
+        
+        /* ===== COMPONENT: CARDS ===== */
+        .card {
+            background: var(--bg-secondary);
+            border-radius: var(--radius-lg);
+            padding: var(--space-xl);
+            transition: all var(--duration-normal) ease-out;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .card-standard {
+            /* Base card styles already applied */
+        }
+        
+        .card-standard:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-neon-sm);
+            border-color: rgba(0, 255, 136, 0.3);
+        }
+        
+        .card-featured {
+            background: linear-gradient(135deg, var(--bg-secondary) 0%, rgba(0, 255, 136, 0.05) 100%);
+            border-color: var(--neon-green-500);
+            box-shadow: var(--shadow-neon-md);
+        }
+        
+        .card-featured:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-neon-lg);
+            animation: border-glow 2s ease-in-out infinite;
+        }
+        
+        .card-negative {
+            background: linear-gradient(135deg, var(--bg-secondary) 0%, rgba(255, 68, 68, 0.05) 100%);
+            border-color: var(--semantic-error);
+        }
+        
+        /* ===== LAYOUT: HERO SECTION ===== */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background-image: url('./hero-team-collaboration.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(
+                135deg, 
+                rgba(15, 15, 15, 0.75) 0%, 
+                rgba(26, 26, 26, 0.6) 50%,
+                rgba(15, 15, 15, 0.8) 100%
+            );
+            z-index: 1;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: var(--container-max);
+            margin: 0 auto;
+            padding: 0 var(--space-lg);
+            text-align: center;
+            color: var(--text-primary);
+        }
+        
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            padding: var(--space-sm) var(--space-lg);
+            background: rgba(0, 255, 136, 0.1);
+            border: 1px solid var(--neon-green-500);
+            border-radius: var(--radius-xl);
+            font-size: var(--fs-body);
+            font-weight: 600;
+            color: var(--neon-green-500);
+            margin-bottom: var(--space-xl);
+            backdrop-filter: blur(8px);
+            box-shadow: var(--shadow-neon-sm);
+        }
+        
+        .hero-title {
+            font-family: var(--font-display);
+            font-size: var(--fs-hero);
+            font-weight: 900;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            margin-bottom: var(--space-lg);
+            text-shadow: var(--glow-hero);
+        }
+        
+        .hero-title .gradient-text {
+            background: linear-gradient(135deg, var(--neon-green-500) 0%, var(--neon-cyan-500) 100%);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradient-shift 4s ease-in-out infinite;
+        }
+        
+        .hero-subtitle {
+            font-size: var(--fs-subtitle);
+            font-weight: 400;
+            color: var(--text-secondary);
+            margin-bottom: var(--space-2xl);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .hero-actions {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-md);
+            align-items: center;
+        }
+        
+        /* ===== LAYOUT: SECTIONS ===== */
+        .section {
+            padding: var(--space-3xl) 0;
+        }
+        
+        .section-dark {
+            background: var(--bg-secondary);
+        }
+        
+        .container {
+            max-width: var(--container-max);
+            margin: 0 auto;
+            padding: 0 var(--space-lg);
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: var(--space-2xl);
+        }
+        
+        .section-title {
+            font-family: var(--font-display);
+            font-size: var(--fs-title);
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: var(--space-md);
+            text-shadow: var(--glow-title);
+        }
+        
+        .section-subtitle {
+            font-size: var(--fs-large);
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        /* ===== SPECIFIC SECTIONS ===== */
+        .differentiator-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: var(--space-lg);
+            margin-bottom: var(--space-2xl);
+        }
+        
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            padding: var(--space-xs) var(--space-sm);
+            background: rgba(0, 255, 136, 0.1);
+            color: var(--neon-green-500);
+            border-radius: var(--radius-sm);
+            font-size: var(--fs-small);
+            font-weight: 600;
+            margin-right: var(--space-xs);
+            margin-bottom: var(--space-xs);
+        }
+        
+        .quote-card {
+            background: linear-gradient(135deg, var(--bg-tertiary) 0%, rgba(0, 255, 136, 0.05) 100%);
+            border-left: 4px solid var(--neon-green-500);
+            border-radius: var(--radius-lg);
+            padding: var(--space-xl);
+            box-shadow: var(--shadow-neon-sm);
+        }
+        
+        .quote-icon {
+            width: 48px;
+            height: 48px;
+            color: var(--neon-green-500);
+            margin-bottom: var(--space-lg);
+            filter: drop-shadow(var(--glow-subtle));
+        }
+        
+        .quote-text {
+            font-size: var(--fs-large);
+            font-weight: 600;
+            color: var(--text-primary);
+            line-height: 1.4;
+        }
+        
+        .options-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--space-lg);
+            margin-bottom: var(--space-2xl);
+        }
+        
+        .option-icon {
+            width: 64px;
+            height: 64px;
+            background: var(--bg-tertiary);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: var(--space-lg);
+            transition: all var(--duration-fast) ease-out;
+        }
+        
+        .option-icon.featured {
+            background: var(--neon-green-500);
+            box-shadow: var(--shadow-neon-md);
+        }
+        
+        .option-icon svg {
+            width: 32px;
+            height: 32px;
+        }
+        
+        .option-title {
+            font-family: var(--font-display);
+            font-size: var(--fs-subtitle);
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: var(--space-md);
+        }
+        
+        .option-description {
+            font-size: var(--fs-body);
+            color: var(--text-secondary);
+            margin-bottom: var(--space-md);
+        }
+        
+        .popular-badge {
+            display: inline-flex;
+            align-items: center;
+            color: var(--neon-green-500);
+            font-weight: 600;
+            font-size: var(--fs-body);
+        }
+        
+        /* ===== CTA SECTION ===== */
+        .cta-section {
+            position: relative;
+            background-image: url('./synergy-network.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(
+                135deg, 
+                rgba(0, 255, 136, 0.15) 0%, 
+                rgba(0, 212, 255, 0.1) 50%,
+                rgba(139, 92, 246, 0.08) 100%
+            );
+            background-size: 200% 200%;
+            animation: gradient-shift 8s ease-in-out infinite;
+            z-index: 1;
+        }
+        
+        .cta-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: var(--text-primary);
+        }
+        
+        .cta-title {
+            font-family: var(--font-display);
+            font-size: var(--fs-hero);
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: var(--space-lg);
+            text-shadow: var(--glow-hero);
+        }
+        
+        .cta-subtitle {
+            font-size: var(--fs-large);
+            color: var(--text-secondary);
+            margin-bottom: var(--space-2xl);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .cta-actions {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-md);
+            align-items: center;
+            margin-bottom: var(--space-lg);
+        }
+        
+        .cta-note {
+            font-size: var(--fs-body);
+            color: var(--text-tertiary);
+        }
+        
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--bg-primary);
+            border-top: 1px solid rgba(0, 255, 136, 0.1);
+            padding: var(--space-2xl) 0 var(--space-lg);
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--space-xl);
+            margin-bottom: var(--space-xl);
+        }
+        
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            margin-bottom: var(--space-md);
+        }
+        
+        .footer-logo {
+            height: 40px;
+            width: auto;
+            filter: drop-shadow(var(--glow-logo));
+        }
+        
+        .footer-brand-text {
+            margin-left: var(--space-sm);
+            font-family: var(--font-display);
+            font-size: var(--fs-large);
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+        
+        .footer-description {
+            color: var(--text-tertiary);
+            line-height: 1.6;
+        }
+        
+        .footer-section-title {
+            font-size: var(--fs-body);
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: var(--space-md);
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: var(--space-xs);
+        }
+        
+        .footer-link {
+            color: var(--text-tertiary);
+            text-decoration: none;
+            transition: color var(--duration-fast) ease-out;
+        }
+        
+        .footer-link:hover {
+            color: var(--neon-cyan-500);
+            text-shadow: var(--glow-subtle);
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: var(--space-lg);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: var(--space-md);
+        }
+        
+        .footer-copyright {
+            color: var(--text-tertiary);
+            font-size: var(--fs-small);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: var(--space-md);
+        }
+        
+        .social-link {
+            color: var(--text-tertiary);
+            transition: all var(--duration-fast) ease-out;
+        }
+        
+        .social-link:hover {
+            color: var(--neon-green-500);
+            filter: drop-shadow(var(--glow-subtle));
+            transform: translateY(-2px);
+        }
+        
+        .social-link svg {
+            width: 24px;
+            height: 24px;
+        }
+        
+        /* ===== MODAL STYLES ===== */
+        .modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(8px);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: var(--space-lg);
+            opacity: 0;
+            visibility: hidden;
+            transition: all var(--duration-normal) ease-out;
+        }
+        
+        .modal.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .modal-content {
+            background: var(--bg-modal);
+            border-radius: var(--radius-xl);
+            border: 1px solid rgba(0, 255, 136, 0.2);
+            box-shadow: var(--shadow-neon-lg);
+            max-width: 600px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            transform: scale(0.9) translateY(20px);
+            transition: transform var(--duration-normal) ease-out;
+        }
+        
+        .modal.active .modal-content {
+            transform: scale(1) translateY(0);
+        }
+        
+        .modal-header {
+            padding: var(--space-lg);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .modal-title {
+            font-family: var(--font-display);
+            font-size: var(--fs-subtitle);
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+        
+        .modal-close {
+            background: none;
+            border: none;
+            color: var(--text-tertiary);
+            cursor: pointer;
+            padding: var(--space-xs);
+            transition: color var(--duration-fast) ease-out;
+        }
+        
+        .modal-close:hover {
+            color: var(--neon-green-500);
+        }
+        
+        .modal-body {
+            padding: var(--space-lg);
+        }
+        
+        .modal-footer {
+            padding: var(--space-lg);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* ===== FORM STYLES ===== */
+        .form-group {
+            margin-bottom: var(--space-lg);
+        }
+        
+        .form-label {
+            display: block;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: var(--space-xs);
+            font-size: var(--fs-body);
+        }
+        
+        .form-input,
+        .form-textarea {
+            width: 100%;
+            padding: var(--space-sm) var(--space-md);
+            background: var(--bg-tertiary);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-md);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-size: var(--fs-body);
+            transition: all var(--duration-fast) ease-out;
+        }
+        
+        .form-input:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--neon-green-500);
+            box-shadow: var(--shadow-neon-sm);
+        }
+        
+        .form-textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+        
+        /* ===== UTILITY CLASSES ===== */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all var(--duration-slow) ease-out;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .icon {
+            width: 24px;
+            height: 24px;
+            fill: currentColor;
+        }
+        
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+        
+        /* ===== RESPONSIVE DESIGN ===== */
+        @media (max-width: 768px) {
+            :root {
+                --fs-hero: var(--fs-hero-mobile);
+                --fs-title: var(--fs-title-mobile);
+                --fs-subtitle: var(--fs-subtitle-mobile);
+                --fs-large: var(--fs-large-mobile);
+                --fs-body: var(--fs-body-mobile);
+                --fs-small: var(--fs-small-mobile);
+                --nav-height: var(--nav-height-mobile);
+                --space-3xl: var(--space-2xl);
+                --space-4xl: var(--space-3xl);
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .hero-actions {
+                flex-direction: column;
+                gap: var(--space-sm);
+            }
+            
+            .differentiator-grid,
+            .options-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .modal-content {
+                margin: var(--space-sm);
+                max-height: calc(100vh - var(--space-lg));
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 var(--space-sm);
+            }
+            
+            .nav-container {
+                padding: 0 var(--space-sm);
+            }
+            
+            .hero {
+                background-attachment: scroll;
+            }
+            
+            .cta-section {
+                background-attachment: scroll;
+            }
+        }
+        
+        /* ===== REDUCED MOTION ===== */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="https://res.cloudinary.com/dnvvpbycv/image/upload/v1756587636/logo-SN-remueveFondo_w662zx.png" alt="Simple Nutricion" class="nav-logo">
+                <span class="nav-title">SIMPLE NUTRICION</span>
+            </div>
+            <div class="nav-links">
+                <a href="#diferenciador" class="nav-link">Por qué somos diferentes</a>
+                <a href="#opciones" class="nav-link">Opciones</a>
+                <a href="#cta" class="btn btn-primary-neon">Conocer más</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge fade-in">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                45+ años transformando vidas con ciencia
+            </div>
+            <h1 class="hero-title fade-in">
+                La verdad sobre <br class="hidden sm:inline"/>
+                <span class="gradient-text">Herbalife</span>
+            </h1>
+            <p class="hero-subtitle fade-in">
+                Existe una gran diferencia entre un negocio multinivel legítimo y un esquema piramidal. Aquí te explicamos la realidad.
+            </p>
+            <div class="hero-actions fade-in">
+                <a href="#diferenciador" class="btn btn-cta">
+                    Quiero informarme
+                    <svg class="icon" style="margin-left: 8px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                    </svg>
+                </a>
+                <a href="#cta" class="btn btn-ghost-neon">Conocer el negocio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciador Section -->
+    <section class="section section-dark" id="diferenciador">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title fade-in">La diferencia clave</h2>
+                <p class="section-subtitle fade-in">
+                    No todos los modelos de negocio son iguales. Aquí está la distinción fundamental.
+                </p>
+            </div>
+            
+            <div class="differentiator-grid">
+                <!-- Piramidal Card -->
+                <div class="card card-negative fade-in">
+                    <div class="option-icon" style="background: var(--semantic-error);">
+                        <svg class="icon" style="color: white;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </div>
+                    <h3 class="option-title">Esquema Piramidal</h3>
+                    <p class="option-description">
+                        No existe un <strong>producto real</strong>. Las ganancias dependen únicamente de reclutar personas, sin valor tangible.
+                    </p>
+                </div>
+
+                <!-- Multinivel Card -->
+                <div class="card card-featured fade-in">
+                    <div class="option-icon featured">
+                        <svg class="icon" style="color: var(--bg-primary);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                        </svg>
+                    </div>
+                    <h3 class="option-title">Negocio Multinivel</h3>
+                    <p class="option-description">
+                        <strong>Sí existe un producto real</strong> que cambia vidas. En nuestro caso, hablamos de productos respaldados por ciencia con más de 45 años en el mercado.
+                    </p>
+                    <div style="margin-top: var(--space-lg);">
+                        <span class="badge">Producto real</span>
+                        <span class="badge">Respaldo científico</span>
+                        <span class="badge">45+ años</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Credibility Stats -->
+            <div style="display: flex; justify-content: center; gap: var(--space-lg); flex-wrap: wrap; margin-top: var(--space-2xl);">
+                <div class="card card-standard fade-in" style="display: flex; align-items: center; padding: var(--space-lg);">
+                    <svg class="icon" style="color: var(--neon-green-500); width: 32px; height: 32px; margin-right: var(--space-sm);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                    <div>
+                        <div style="font-size: var(--fs-large); font-weight: 700; color: var(--text-primary);">45+</div>
+                        <div style="font-size: var(--fs-small); color: var(--text-tertiary);">años en el mercado</div>
+                    </div>
+                </div>
+                <div class="card card-standard fade-in" style="display: flex; align-items: center; padding: var(--space-lg);">
+                    <svg class="icon" style="color: var(--neon-green-500); width: 32px; height: 32px; margin-right: var(--space-sm);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                    </svg>
+                    <div>
+                        <div style="font-size: var(--fs-body); font-weight: 700; color: var(--text-primary);">Respaldo científico</div>
+                        <div style="font-size: var(--fs-small); color: var(--text-tertiary);">Productos validados</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Realidad del Negocio Section -->
+    <section class="section" id="realidad">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2xl); align-items: center;">
+                <div class="fade-in">
+                    <h2 class="section-title" style="text-align: left; margin-bottom: var(--space-lg);">La realidad del negocio</h2>
+                    <p style="font-size: var(--fs-large); color: var(--text-secondary); margin-bottom: var(--space-lg);">
+                        Seguramente vas a decir: <em>"pero no todos tienen resultados"</em>. Y por supuesto que no.
+                    </p>
+                    <p style="font-size: var(--fs-large); color: var(--text-secondary); margin-bottom: var(--space-lg);">
+                        Así como todos los que entran a la universidad no se gradúan, ni todos los que abren un negocio tradicional lo hacen funcionar.
+                    </p>
+                    <p style="font-size: var(--fs-large); color: var(--text-secondary);">
+                        <strong style="color: var(--text-primary);">¿Y sabes por qué?</strong> Porque el resultado depende del trabajo que uno ponga, y no solamente de un sistema.
+                    </p>
+                </div>
+                <div class="fade-in">
+                    <div class="quote-card">
+                        <svg class="quote-icon" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+                        </svg>
+                        <blockquote class="quote-text">
+                            El resultado depende del trabajo que uno ponga, y no solamente de un sistema.
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Opciones de Participación Section -->
+    <section class="section section-dark" id="opciones" style="background-image: url('./opportunity-levels.png'); background-size: cover; background-position: center; position: relative;">
+        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(135deg, rgba(15, 15, 15, 0.85) 0%, rgba(26, 26, 26, 0.7) 50%, rgba(15, 15, 15, 0.9) 100%); z-index: 1;"></div>
+        <div class="container" style="position: relative; z-index: 2;">
+            <div class="section-header">
+                <h2 class="section-title fade-in">Opciones para todos</h2>
+                <p class="section-subtitle fade-in">
+                    En Herbalife hay espacio para diferentes niveles de compromiso. Tú decides cómo participar.
+                </p>
+            </div>
+
+            <div class="options-grid">
+                <!-- Consumidor -->
+                <div class="card card-standard fade-in">
+                    <div class="option-icon" style="background: var(--neon-cyan-500);">
+                        <svg class="icon" style="color: var(--bg-primary);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="option-title">Consumidor</h3>
+                    <p class="option-description">
+                        Simplemente aman el producto y lo consumen para mejorar su calidad de vida y bienestar personal.
+                    </p>
+                </div>
+
+                <!-- Ingreso Extra -->
+                <div class="card card-featured fade-in">
+                    <div class="option-icon featured">
+                        <svg class="icon" style="color: var(--bg-primary);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="option-title">Ingreso Extra</h3>
+                    <p class="option-description">
+                        Comparten su experiencia y a través de eso pueden ganar un dinero extra para sus gastos y metas.
+                    </p>
+                    <div class="popular-badge">
+                        Más popular
+                        <svg class="icon" style="margin-left: 4px;" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Carrera Profesional -->
+                <div class="card card-standard fade-in">
+                    <div class="option-icon" style="background: var(--neon-purple-500);">
+                        <svg class="icon" style="color: white;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="option-title">Carrera Profesional</h3>
+                    <p class="option-description">
+                        Lo han convertido en su carrera profesional y han logrado alcanzar libertad financiera y de tiempo.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Nota de transparencia -->
+            <div class="fade-in" style="max-width: 600px; margin: 0 auto; text-align: center;">
+                <div style="background: var(--bg-tertiary); border-left: 4px solid var(--text-tertiary); border-radius: var(--radius-lg); padding: var(--space-lg);">
+                    <p style="font-size: var(--fs-large); color: var(--text-secondary); font-weight: 500;">
+                        Los que no hacen nada, no ganan nada. Así de simple, como en cualquier proceso.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final Section -->
+    <section class="cta-section section" id="cta">
+        <div class="container">
+            <div class="cta-content fade-in">
+                <h2 class="cta-title">
+                    Antes de opinar, infórmate
+                </h2>
+                <p class="cta-subtitle">
+                    O mejor aún, permítenos demostrarte realmente cómo funciona. Porque claro que sí este negocio funciona, pero solamente para los que están dispuestos a trabajar por sus sueños.
+                </p>
+                <div class="cta-actions">
+                    <button class="btn btn-cta" onclick="showContactModal()">
+                        Quiero conocer el negocio
+                        <svg class="icon" style="margin-left: 8px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </button>
+                    <a href="#diferenciador" class="btn btn-ghost-neon">Leer más información</a>
+                </div>
+                <p class="cta-note">
+                    Comenta o envíanos la palabra <strong style="color: var(--neon-green-500);">"NEGOCIO"</strong> y te enseñamos cómo comenzar
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <img src="https://res.cloudinary.com/dnvvpbycv/image/upload/v1756587636/logo-SN-remueveFondo_w662zx.png" alt="Simple Nutricion" class="footer-logo">
+                        <span class="footer-brand-text">Simple Nutricion</span>
+                    </div>
+                    <p class="footer-description">
+                        Transformando vidas con productos respaldados por ciencia y una oportunidad de negocio real.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="footer-section-title">Enlaces</h4>
+                    <ul class="footer-links">
+                        <li><a href="#diferenciador" class="footer-link">Por qué somos diferentes</a></li>
+                        <li><a href="#realidad" class="footer-link">Realidad del negocio</a></li>
+                        <li><a href="#opciones" class="footer-link">Opciones de participación</a></li>
+                        <li><a href="#cta" class="footer-link">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-section-title">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Términos y condiciones</a></li>
+                        <li><a href="javascript:void(0)" onclick="showPrivacyModal()" class="footer-link">Políticas de Privacidad</a></li>
+                        <li><a href="#" class="footer-link">Aviso legal</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">
+                    &copy; 2025 Simple Nutricion. Todos los derechos reservados.
+                </p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/josemarcos.hernandez.904/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/markcos_hdez?igsh=cjc5bDBqYWk2aGty" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                        <svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Contacto -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Comienza ahora</h3>
+                <button class="modal-close" onclick="hideContactModal()">
+                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p style="font-size: var(--fs-body); color: var(--text-secondary); margin-bottom: var(--space-lg);">
+                    Envíanos la palabra <strong style="color: var(--neon-green-500);">"NEGOCIO"</strong> y te contactaremos para mostrarte cómo empezar.
+                </p>
+                <p style="font-size: var(--fs-small); color: var(--text-tertiary); margin-bottom: var(--space-md);">
+                    Contacto: <a href="mailto:marketing@simplenutricion.com" style="color: var(--neon-green-500); font-weight: 600; text-decoration: none;">marketing@simplenutricion.com</a>
+                </p>
+                <form onsubmit="handleFormSubmit(event)">
+                    <div class="form-group">
+                        <label class="form-label">Nombre completo</label>
+                        <input type="text" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">WhatsApp / Teléfono</label>
+                        <input type="tel" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Mensaje</label>
+                        <textarea class="form-textarea">NEGOCIO</textarea>
+                    </div>
+                    <button type="submit" class="btn btn-cta" style="width: 100%;">
+                        Enviar solicitud
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Políticas de Privacidad -->
+    <div id="privacyModal" class="modal">
+        <div class="modal-content" style="max-width: 800px;">
+            <div class="modal-header">
+                <h3 class="modal-title">Políticas de Privacidad</h3>
+                <button class="modal-close" onclick="hidePrivacyModal()">
+                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body" style="max-height: 60vh; overflow-y: auto;">
+                <div style="color: var(--text-secondary); line-height: 1.7;">
+                    <p style="margin-bottom: var(--space-lg);">
+                        Simple Nutricion es propietaria de este sitio web y actúa como controlador de sus datos personales.
+                    </p>
+                    <p style="margin-bottom: var(--space-lg);">
+                        Hemos adoptado esta Política de Privacidad, que determina cómo procesamos la información recopilada por Simple Nutricion, y también proporciona las razones por las que debemos recopilar ciertos datos personales sobre usted. Por lo tanto, debe leer esta Política de Privacidad antes de usar nuestro sitio web.
+                    </p>
+                    <p style="margin-bottom: var(--space-xl);">
+                        Cuidamos sus datos personales y nos comprometemos a garantizar su confidencialidad y seguridad.
+                    </p>
+
+                    <h4 style="font-size: var(--fs-large); font-weight: 700; color: var(--text-primary); margin-bottom: var(--space-md);">Información Personal que Recopilamos</h4>
+                    <p style="margin-bottom: var(--space-lg);">
+                        Cuando visita nuestro sitio, recopilamos automáticamente cierta información sobre su dispositivo, incluida información sobre su navegador web, dirección IP, zona horaria y algunas de las cookies instaladas en su dispositivo. Además, mientras navega por el sitio, recopilamos información sobre las páginas web individuales o productos que ve, qué sitios web o términos de búsqueda lo remitieron al sitio y cómo interactúa con el sitio.
+                    </p>
+                    <p style="margin-bottom: var(--space-xl);">
+                        Además, podríamos recopilar los datos personales que nos proporciona (incluidos, entre otros, nombre, apellido, dirección, información de pago, etc.) durante el registro para poder cumplir con el acuerdo.
+                    </p>
+
+                    <h4 style="font-size: var(--fs-large); font-weight: 700; color: var(--text-primary); margin-bottom: var(--space-md);">¿Por qué Procesamos sus Datos?</h4>
+                    <p style="margin-bottom: var(--space-lg);">
+                        Nuestra máxima prioridad es la seguridad de los datos del cliente y, como tal, podemos procesar solo datos mínimos del usuario, solo en la medida en que sea absolutamente necesario para mantener el sitio web. La información recopilada automáticamente se usa solo para identificar casos potenciales de abuso y establecer información estadística sobre el uso del sitio web.
+                    </p>
+                    <p style="margin-bottom: var(--space-xl);">
+                        Puede visitar el sitio web sin decirnos quién es usted ni revelar ninguna información por la cual alguien pueda identificarlo como un individuo específico e identificable. Sin embargo, si desea utilizar algunas de las funciones del sitio web, o desea recibir nuestro boletín informativo o proporcionar otros detalles completando un formulario, puede proporcionarnos datos personales, como su correo electrónico, nombre, apellido, ciudad de residencia, organización, número de teléfono. Puede optar por no proporcionarnos sus datos personales, pero es posible que no pueda aprovechar algunas de las funciones del sitio web.
+                    </p>
+
+                    <h4 style="font-size: var(--fs-large); font-weight: 700; color: var(--text-primary); margin-bottom: var(--space-md);">Información de Contacto</h4>
+                    <p style="margin-bottom: var(--space-md);">
+                        Si desea contactarnos para comprender más sobre esta Política o desea contactarnos sobre cualquier asunto relacionado con los derechos individuales y su Información Personal, puede enviar un correo electrónico a:
+                    </p>
+                    <p style="font-size: var(--fs-large); font-weight: 600; color: var(--neon-green-500); margin-bottom: var(--space-xl);">
+                        <a href="mailto:marketing@simplenutricion.com" style="color: inherit; text-decoration: none;">marketing@simplenutricion.com</a>
+                    </p>
+
+                    <div style="background: rgba(0, 255, 136, 0.1); border-left: 4px solid var(--neon-green-500); padding: var(--space-lg); border-radius: 0 var(--radius-lg) var(--radius-lg) 0; margin-top: var(--space-xl);">
+                        <p style="color: var(--text-primary); font-weight: 500; margin: 0;">
+                            Agradecemos su confianza y nos comprometemos a manejar su información con el mayor cuidado y respeto posibles.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary-neon" onclick="hidePrivacyModal()">
+                    Cerrar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ===== NAVIGATION SCROLL EFFECT =====
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // ===== SCROLL ANIMATIONS =====
+        if ('IntersectionObserver' in window) {
+            const observerOptions = {
+                threshold: 0.2,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all fade-in elements
+            document.querySelectorAll('.fade-in').forEach(el => {
+                observer.observe(el);
+            });
+        }
+
+        // ===== MODAL FUNCTIONS =====
+        function showContactModal() {
+            const modal = document.getElementById('contactModal');
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function hideContactModal() {
+            const modal = document.getElementById('contactModal');
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        function showPrivacyModal() {
+            const modal = document.getElementById('privacyModal');
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function hidePrivacyModal() {
+            const modal = document.getElementById('privacyModal');
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal on backdrop click
+        document.querySelectorAll('.modal').forEach(modal => {
+            modal.addEventListener('click', function(e) {
+                if (e.target === this) {
+                    this.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                }
+            });
+        });
+
+        // ===== FORM SUBMISSION =====
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            alert('¡Gracias por tu interés! Te contactaremos pronto para mostrarte cómo funciona el negocio de Simple Nutricion.');
+            hideContactModal();
+        }
+
+        // ===== SMOOTH SCROLL =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offset = 72;
+                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - offset;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // ===== KEYBOARD ACCESSIBILITY =====
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                const activeModal = document.querySelector('.modal.active');
+                if (activeModal) {
+                    activeModal.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                }
+            }
+        });
+    </script>
+</body>
+</html>
